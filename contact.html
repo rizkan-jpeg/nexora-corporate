@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact — NEXORA</title>
+<meta name="description" content="Start a project with NEXORA (fictional). Demo enquiry form — nothing is sent.">
+<meta name="theme-color" content="#0f1416">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,300..800&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <nav class="wrap nav" aria-label="Main">
+    <a class="logo" href="index.html" aria-label="NEXORA home"><svg viewBox="0 0 26 26" aria-hidden="true"><rect x="1" y="1" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"/><path d="M7.5 19V7.5l11 11V7" fill="none" stroke="#2a3cf5" stroke-width="2.6"/></svg>NEXORA</a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">Company</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <a class="btn nav-cta" href="contact.html">Start a project <span class="arrow" aria-hidden="true">→</span></a>
+    <button class="menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
+  </nav>
+</header>
+<main id="main">
+
+<section class="page-intro wrap">
+  <span class="label"><b>●</b> Contact</span>
+  <h1 class="reveal">Tell us about<br>your project.</h1>
+  <p class="lead reveal">Share a few details and a lead engineer will get back to you within two working days.</p>
+</section>
+<section class="section wrap" style="padding-top:clamp(2.5rem,5vw,4rem)">
+  <div class="contact-grid">
+    <div class="offices">
+      <div class="office reveal"><span class="mono" style="color:var(--blue)">Head office</span><h3>Banda Aceh</h3><p>Aceh, Indonesia</p><p>Mon–Fri · 08:30–17:00 WIB</p></div>
+      <div class="office reveal"><span class="mono" style="color:var(--blue)">Design studio</span><h3>Jakarta</h3><p>DKI Jakarta, Indonesia</p><p>Mon–Fri · 09:00–18:00 WIB</p></div>
+      <div class="office reveal"><span class="mono" style="color:var(--blue)">Write to us</span><a href="mailto:studio@nexora.example">studio@nexora.example</a><p>Fictional address — this is a concept site.</p></div>
+    </div>
+    <form id="contact-form" class="form" novalidate>
+      <div class="field"><label for="name">Full name *</label><input id="name" name="name" autocomplete="name"><span class="error" aria-live="polite"></span></div>
+      <div class="field"><label for="email">Email *</label><input id="email" name="email" type="email" autocomplete="email"><span class="error" aria-live="polite"></span></div>
+      <div class="field"><label for="company">Organisation</label><input id="company" name="company" autocomplete="organization"><span class="error"></span></div>
+      <div class="field"><label for="service">Service *</label>
+        <select id="service" name="service"><option value="">Select…</option><option>Structural design</option><option>Infrastructure</option><option>Site supervision</option><option>Assessment &amp; retrofit</option><option>Not sure yet</option></select>
+        <span class="error" aria-live="polite"></span></div>
+      <div class="field field--full"><label for="budget">Estimated budget</label>
+        <select id="budget" name="budget"><option value="">Prefer not to say</option><option>Under Rp 1 billion</option><option>Rp 1–10 billion</option><option>Above Rp 10 billion</option></select><span class="error"></span></div>
+      <div class="field field--full"><label for="message">Project details *</label><textarea id="message" name="message" rows="5" placeholder="Location, type of structure, timeline…"></textarea><span class="error" aria-live="polite"></span></div>
+      <div class="form-foot"><small>Demo form: nothing is sent to a server. Your entry is saved only in this browser.</small><button class="btn" type="submit">Send enquiry <span class="arrow" aria-hidden="true">→</span></button></div>
+    </form>
+  </div>
+</section>
+<section class="section wrap" style="padding-top:0">
+  <div class="two-col">
+    <span class="label"><b>?</b> FAQ</span>
+    <div class="faq reveal">
+      <details><summary>Do you work outside Aceh and Jakarta?</summary><p>Yes. We have delivered projects in nine provinces and send a site team wherever the structure is.</p></details>
+      <details><summary>Can you review a design made by another consultant?</summary><p>Yes — independent design checks are a large part of our assessment work.</p></details>
+      <details><summary>How is a first estimate prepared?</summary><p>From your brief and any existing drawings we propose a scope, a team and a fee range, free of charge.</p></details>
+      <details><summary>Is NEXORA a real company?</summary><p>No. NEXORA is a fictional company created for a web development portfolio. No enquiries are processed.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="logo" href="index.html"><svg viewBox="0 0 26 26" aria-hidden="true"><rect x="1" y="1" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"/><path d="M7.5 19V7.5l11 11V7" fill="none" stroke="#2a3cf5" stroke-width="2.6"/></svg>NEXORA</a>
+        <p style="max-width:34ch">Structural and infrastructure engineering for a growing Indonesia. Bridges, buildings and roads, designed to last.</p>
+      </div>
+      <div><h4>Company</h4><ul><li><a href="about.html">About</a></li><li><a href="about.html#team">Leadership</a></li><li><a href="projects.html">Projects</a></li></ul></div>
+      <div><h4>Services</h4><ul><li><a href="services.html#structural">Structural design</a></li><li><a href="services.html#infrastructure">Infrastructure</a></li><li><a href="services.html#supervision">Site supervision</a></li><li><a href="services.html#assessment">Assessment</a></li></ul></div>
+      <div><h4>Contact</h4><ul><li><a href="mailto:studio@nexora.example">studio@nexora.example</a></li><li>Banda Aceh · Jakarta</li><li><a href="contact.html">Enquiry form</a></li></ul></div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="year">2026</span> NEXORA — a fictional company. Concept website by Rizkan Aziz.</span>
+      <span>Photography from <a href="https://unsplash.com" style="text-decoration:underline">Unsplash</a> (Unsplash License) · <a href="README.md#photo-credits" style="text-decoration:underline">credits</a></span>
+    </div>
+  </div>
+</footer>
+<script src="js/main.js" defer></script>
+</body>
+</html>
