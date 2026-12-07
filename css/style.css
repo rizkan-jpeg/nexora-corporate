@@ -300,3 +300,5 @@ button, input, select, textarea { font: inherit; color: inherit; }
   *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
   .reveal, .reveal-img { opacity: 1; transform: none; clip-path: none; }
 }
+
+[hidden] { display: none !important; }
