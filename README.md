@@ -4,7 +4,7 @@ A company-profile website for **NEXORA**, a fictional structural and infrastruct
 
 ![NEXORA home page](docs/desktop-01-home.png)
 
-**Live demo:** not deployed yet. GitHub Pages is planned.
+**Live demo:** [https://rizkan-jpeg.github.io/nexora-corporate/](https://rizkan-jpeg.github.io/nexora-corporate/)
 
 ## Features
 
@@ -27,7 +27,7 @@ HTML5 · CSS3 (custom properties, grid, `color-mix`) · vanilla JavaScript · Go
 ## Run locally
 
 ```bash
-git clone https://github.com/<your-username>/nexora-corporate.git
+git clone https://github.com/rizkan-jpeg/nexora-corporate.git
 cd nexora-corporate
 python3 -m http.server 8000   # or open index.html directly
 ```
